@@ -4,3 +4,5 @@ __pycache__
 # Arquivos temporários de bloqueio criados pelo Excel (~$arquivo.xlsx)
 Planilhas/~$*.xlsx
 
+# Artefatos temporários locais (capturas de tela, rascunhos)
+.tmp-*
