@@ -150,16 +150,14 @@ async function loadData() {
     buildMonthOrder();
 
     render();
+    statusEl.classList.remove('is-error');
     statusEl.innerHTML =
       `<span class="dot"></span> ${RAW_DATA.length} REGISTROS · API`;
 
   } catch (err) {
     console.error('[APP] Erro ao carregar dados:', err);
-    statusEl.innerHTML =
-      `<span class="dot" style="background:var(--red);"></span> SEM CONEXÃO`;
-    statusEl.style.color = 'var(--red)';
-    statusEl.style.borderColor = 'rgba(232,99,107,0.3)';
-    statusEl.style.background = 'rgba(232,99,107,0.08)';
+    statusEl.classList.add('is-error');
+    statusEl.innerHTML = `<span class="dot"></span> SEM CONEXÃO`;
 
     // Se já temos dados em cache, mantém o dashboard
     if (RAW_DATA.length > 0) {
