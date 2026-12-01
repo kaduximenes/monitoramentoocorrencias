@@ -122,7 +122,8 @@ do backend ([excel_reader.py](backend/excel_reader.py)).
 | Degradê | `#2A688F` → `#42B9EB` | — | — |
 
 Fundos previstos no manual: azul, branco, degradê e fotográfico. O painel usa
-fundo `#ECEDED`, painéis brancos e o degradê como filete sob o cabeçalho.
+cabeçalho em azul `#13335A` com textos em branco, fundo `#ECEDED` e painéis
+brancos; o degradê aparece como filete sob o cabeçalho.
 
 ### Tipografia — Cera Pro
 
